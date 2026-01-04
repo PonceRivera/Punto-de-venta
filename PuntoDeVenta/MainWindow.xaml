@@ -1,0 +1,188 @@
+<Window x:Class="PuntoDeVenta.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PuntoDeVenta"
+        mc:Ignorable="d"
+        Title="Punto de Venta - Moderno" Height="700" Width="1000"
+        Background="#F0F2F5" FontFamily="Segoe UI">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="320"/> <!-- Sidebar Favoritos -->
+        </Grid.ColumnDefinitions>
+
+        <!-- COLUMNA IZQUIERDA: INTERFAZ PRINCIPAL -->
+        <Grid Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/> <!-- Header -->
+                <RowDefinition Height="Auto"/> <!-- Inputs -->
+                <RowDefinition Height="*"/>    <!-- List -->
+                <RowDefinition Height="Auto"/> <!-- Footer/Total -->
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <Border Grid.Row="0" Background="#1A237E" Padding="20">
+                <TextBlock Text="PUNTO DE VENTA" Foreground="White" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center"/>
+            </Border>
+
+            <!-- Inputs Area -->
+            <Border Grid.Row="1" Background="White" Margin="20,20,20,10" Padding="15" CornerRadius="8">
+                <Border.Effect>
+                    <DropShadowEffect Color="#DDDDDD" BlurRadius="10" ShadowDepth="2" Direction="270" Opacity="0.5"/>
+                </Border.Effect>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Código de Barras" FontWeight="SemiBold" Foreground="#555" Margin="0,0,0,5"/>
+                        <TextBox x:Name="CodigoDeBarrasTextBox" Width="250" Padding="8" FontSize="14" KeyDown="CodigoDeBarrasTextBox_KeyDown" BorderBrush="#CCC" BorderThickness="1"/>
+                    </StackPanel>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Buscar Producto (Nombre)" FontWeight="SemiBold" Foreground="#555" Margin="0,0,0,5"/>
+                        <TextBox x:Name="BuscarProductoTextBox" Width="300" Padding="8" FontSize="14" KeyDown="BuscarProductoTextBox_KeyDown" BorderBrush="#CCC" BorderThickness="1"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- Product List -->
+            <Border Grid.Row="2" Background="White" Margin="20,10,20,10" CornerRadius="8" Padding="10">
+                <Border.Effect>
+                    <DropShadowEffect Color="#DDDDDD" BlurRadius="10" ShadowDepth="2" Direction="270" Opacity="0.5"/>
+                </Border.Effect>
+                <ListView x:Name="VentaListView" BorderThickness="0" FontSize="16">
+                    <ListView.View>
+                        <GridView>
+                            <GridViewColumn Header="PRODUCTO" Width="450" DisplayMemberBinding="{Binding Nombre}"/>
+                            <GridViewColumn Header="PRECIO" Width="100" DisplayMemberBinding="{Binding Precio, StringFormat=C, ConverterCulture='es-MX'}"/>
+                        </GridView>
+                    </ListView.View>
+                </ListView>
+            </Border>
+
+            <!-- Footer / Total Area -->
+            <Border Grid.Row="3" Background="#1A237E" Padding="20">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Grid.Column="0">
+                        <Button x:Name="LimpiarButton" Content="LIMPIAR TODO" Width="150" Height="40" Background="#D32F2F" Foreground="White" FontWeight="Bold" BorderThickness="0" Cursor="Hand" Click="LimpiarButton_Click">
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="5"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Grid.Column="1">
+                        <TextBlock x:Name="TotalTextBlock" Text="Total: $0.00" Foreground="White" FontSize="28" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,30,0"/>
+                        <Button x:Name="PagarButton" Content="PAGAR" Width="180" Height="50" Background="#4CAF50" Foreground="White" FontSize="18" FontWeight="Bold" BorderThickness="0" Cursor="Hand" Click="PagarButton_Click">
+                            <Button.Resources>
+                                <Style TargetType="Border">
+                                    <Setter Property="CornerRadius" Value="5"/>
+                                </Style>
+                            </Button.Resources>
+                        </Button>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </Grid>
+
+        <!-- COLUMNA DERECHA: SIDEBAR FAVORITOS -->
+        <Border Grid.Column="1" Background="#F9FAFB" BorderBrush="#E0E0E0" BorderThickness="1,0,0,0">
+            <Grid Margin="15">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="RÁPIDOS" Grid.Row="0" FontSize="18" FontWeight="Bold" Foreground="#1A237E" Margin="0,0,0,15" HorizontalAlignment="Center"/>
+
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <WrapPanel x:Name="FavoritosPanel" Orientation="Horizontal" HorizontalAlignment="Center"/>
+                </ScrollViewer>
+            </Grid>
+        </Border>
+
+        <!-- MODAL PARA PRECIO MANUAL (Grid.ColumnSpan=2 para cubrir todo) -->
+        <Grid x:Name="ModalPanel" Visibility="Collapsed" Background="#aa000000" Grid.ColumnSpan="2">
+            <Border Background="White" Width="400" Height="250" CornerRadius="10" VerticalAlignment="Center" HorizontalAlignment="Center" Padding="20">
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="Producto No Encontrado" FontSize="18" FontWeight="Bold" Foreground="#333" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                    <TextBlock Text="¿Desea agregarlo manualmente?" FontSize="14" Foreground="#666" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="ModalNombreProducto" Text="Producto X" FontSize="16" FontWeight="SemiBold" Foreground="#1A237E" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+                    
+                    <DockPanel LastChildFill="True" Margin="20,0,20,20">
+                        <TextBlock Text="Precio: $" FontSize="16" VerticalAlignment="Center" DockPanel.Dock="Left"/>
+                        <TextBox x:Name="ModalPrecioTextBox" FontSize="16" Padding="5" Margin="5,0,0,0" KeyDown="ModalPrecioTextBox_KeyDown"/>
+                    </DockPanel>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                        <Button Content="Cancelar" Width="100" Height="35" Margin="10" Background="#E0E0E0" Click="ModalCancelar_Click"/>
+                        <Button Content="Agregar" Width="100" Height="35" Margin="10" Background="#1A237E" Foreground="White" Click="ModalAgregar_Click"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- MODAL DE PAGO -->
+        <Grid x:Name="ModalPago" Visibility="Collapsed" Background="#aa000000" Grid.ColumnSpan="2">
+            <Border Background="White" Width="500" Height="420" CornerRadius="10" VerticalAlignment="Center" HorizontalAlignment="Center" Padding="25">
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="💰 PROCESAR PAGO" FontSize="20" FontWeight="Bold" Foreground="#1A237E" HorizontalAlignment="Center" Margin="0,0,0,15"/>
+                    
+                    <!-- Total a Pagar -->
+                    <Border Background="#F0F2F5" Padding="15" CornerRadius="5" Margin="0,0,0,15">
+                        <StackPanel>
+                            <TextBlock Text="Total a Pagar:" FontSize="14" Foreground="#666" HorizontalAlignment="Center"/>
+                            <TextBlock x:Name="ModalPagoTotal" Text="$0.00" FontSize="32" FontWeight="Bold" Foreground="#1A237E" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Selección de Método de Pago -->
+                    <TextBlock Text="Método de Pago:" FontSize="14" Foreground="#666" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,20">
+                        <Button x:Name="BtnEfectivo" Content="💵 EFECTIVO" Width="140" Height="50" Margin="5" Background="#4CAF50" Foreground="White" FontWeight="Bold" Click="BtnEfectivo_Click"/>
+                        <Button x:Name="BtnTarjeta" Content="💳 TARJETA" Width="140" Height="50" Margin="5" Background="#2196F3" Foreground="White" FontWeight="Bold" Click="BtnTarjeta_Click"/>
+                    </StackPanel>
+
+                    <!-- PANEL EFECTIVO -->
+                    <StackPanel x:Name="PanelEfectivo" Visibility="Collapsed">
+                        <!-- Monto Recibido -->
+                        <DockPanel LastChildFill="True" Margin="0,0,0,15">
+                            <TextBlock Text="Recibí: $" FontSize="18" VerticalAlignment="Center" DockPanel.Dock="Left" FontWeight="SemiBold"/>
+                            <TextBox x:Name="ModalPagoMonto" FontSize="20" Padding="8" Margin="5,0,0,0" KeyDown="ModalPagoMonto_KeyDown" TextChanged="ModalPagoMonto_TextChanged"/>
+                        </DockPanel>
+
+                        <!-- Cambio -->
+                        <Border Background="#E8F5E9" Padding="12" CornerRadius="5" Margin="0,0,0,15">
+                            <StackPanel>
+                                <TextBlock Text="Cambio:" FontSize="14" Foreground="#2E7D32" HorizontalAlignment="Center"/>
+                                <TextBlock x:Name="ModalPagoCambio" Text="$0.00" FontSize="28" FontWeight="Bold" Foreground="#2E7D32" HorizontalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+
+                    <!-- PANEL TARJETA -->
+                    <StackPanel x:Name="PanelTarjeta" Visibility="Collapsed">
+                        <Border Background="#E3F2FD" Padding="15" CornerRadius="5" Margin="0,0,0,15">
+                            <StackPanel>
+                                <TextBlock Text="⏳ Esperando confirmación del Datáfono..." FontSize="16" FontWeight="SemiBold" Foreground="#1976D2" TextWrapping="Wrap" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                                <TextBlock Text="Procese el pago en el terminal y presione CONFIRMAR cuando esté listo." FontSize="13" Foreground="#666" TextWrapping="Wrap" HorizontalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                        <Button Content="Cancelar" Width="120" Height="40" Margin="10" Background="#E0E0E0" Click="ModalPagoCancelar_Click"/>
+                        <Button x:Name="ModalPagoConfirmar" Content="CONFIRMAR" Width="180" Height="40" Margin="10" Background="#4CAF50" Foreground="White" FontWeight="Bold" Click="ModalPagoConfirmar_Click" IsEnabled="False"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

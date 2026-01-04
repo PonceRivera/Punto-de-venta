@@ -1,0 +1,16 @@
+# Archivos de compilación y temporales
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+
+# Base de datos local
+*.db
+*.db-shm
+*.db-wal
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

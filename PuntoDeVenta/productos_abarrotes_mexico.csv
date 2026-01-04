@@ -1,0 +1,192 @@
+Categoría,Producto,Marca Ejemplo,Unidad,Descripción
+Lácteos,Leche entera,Lala,Litro,Leche de vaca pasteurizada
+Lácteos,Leche deslactosada,Alpura,Litro,Leche sin lactosa
+Lácteos,Crema,Lala,200ml,Crema para cocinar
+Lácteos,Queso Oaxaca,Cacique,Kg,Queso tipo Oaxaca
+Lácteos,Queso Panela,Alpura,Kg,Queso fresco panela
+Lácteos,Queso Manchego,Lala,Kg,Queso tipo manchego
+Lácteos,Yogurt natural,Danone,1L,Yogurt natural
+Lácteos,Yogurt griego,Chobani,150g,Yogurt estilo griego
+Lácteos,Mantequilla,Gloria,90g,Mantequilla con sal
+Lácteos,Queso Chihuahua,Alpura,Kg,Queso tipo Chihuahua
+Panadería,Pan blanco,Bimbo,680g,Pan de caja blanco
+Panadería,Pan integral,Bimbo,680g,Pan de caja integral
+Panadería,Bolillo,Panadería local,Pieza,Pan bolillo tradicional
+Panadería,Telera,Panadería local,Pieza,Pan telera para tortas
+Panadería,Pan dulce,Marinela,Paquete,Pan dulce variado
+Panadería,Conchas,Panadería local,Pieza,Pan dulce concha
+Panadería,Tortillas de harina,Tía Rosa,500g,Tortillas de harina
+Panadería,Tortillas de maíz,Maseca,1Kg,Tortillas de maíz
+Panadería,Tostadas,Charras,300g,Tostadas de maíz
+Panadería,Galletas Marías,Gamesa,400g,Galletas Marías
+Granos y Cereales,Arroz blanco,Verde Valle,1Kg,Arroz grano largo
+Granos y Cereales,Frijol negro,Isadora,1Kg,Frijol negro
+Granos y Cereales,Frijol pinto,La Costeña,1Kg,Frijol pinto
+Granos y Cereales,Frijol bayo,Isadora,1Kg,Frijol bayo
+Granos y Cereales,Lentejas,Verde Valle,500g,Lentejas
+Granos y Cereales,Garbanzo,Isadora,500g,Garbanzo
+Granos y Cereales,Haba seca,Verde Valle,500g,Haba seca
+Granos y Cereales,Avena,Quaker,1Kg,Avena en hojuelas
+Granos y Cereales,Maíz pozolero,La Costeña,1Kg,Maíz para pozole
+Granos y Cereales,Amaranto,Quali,500g,Amaranto natural
+Aceites y Grasas,Aceite vegetal,Capullo,1L,Aceite vegetal
+Aceites y Grasas,Aceite de oliva,Carbonell,500ml,Aceite de oliva extra virgen
+Aceites y Grasas,Aceite de maíz,Mazola,1L,Aceite de maíz
+Aceites y Grasas,Manteca vegetal,Inca,1Kg,Manteca vegetal
+Aceites y Grasas,Manteca de cerdo,Tradicional,1Kg,Manteca de cerdo
+Condimentos,Sal,La Fina,1Kg,Sal de mesa
+Condimentos,Pimienta negra,McCormick,50g,Pimienta negra molida
+Condimentos,Comino,McCormick,30g,Comino molido
+Condimentos,Orégano,McCormick,20g,Orégano seco
+Condimentos,Canela,McCormick,30g,Canela en polvo
+Condimentos,Ajo en polvo,McCormick,50g,Ajo deshidratado
+Condimentos,Cebolla en polvo,McCormick,50g,Cebolla deshidratada
+Condimentos,Chile en polvo,McCormick,50g,Chile en polvo
+Condimentos,Paprika,McCormick,40g,Paprika
+Condimentos,Laurel,McCormick,10g,Hojas de laurel
+Salsas y Aderezos,Salsa valentina,Valentina,370ml,Salsa picante
+Salsas y Aderezos,Salsa Tabasco,Tabasco,60ml,Salsa picante
+Salsas y Aderezos,Salsa Búfalo,Búfalo,355ml,Salsa picante
+Salsas y Aderezos,Salsa inglesa,Crosse & Blackwell,150ml,Salsa inglesa
+Salsas y Aderezos,Salsa de soya,Kikkoman,150ml,Salsa de soya
+Salsas y Aderezos,Mayonesa,McCormick,380g,Mayonesa
+Salsas y Aderezos,Mostaza,McCormick,250g,Mostaza amarilla
+Salsas y Aderezos,Catsup,Del Monte,397g,Salsa catsup
+Salsas y Aderezos,Salsa BBQ,McCormick,340g,Salsa BBQ
+Salsas y Aderezos,Salsa Maggi,Maggi,100ml,Salsa Maggi
+Enlatados,Atún,Tuny,140g,Atún en agua
+Enlatados,Sardina,Calmex,425g,Sardina en tomate
+Enlatados,Chiles jalapeños,La Costeña,380g,Chiles jalapeños en escabeche
+Enlatados,Chiles chipotles,La Costeña,215g,Chiles chipotles adobados
+Enlatados,Frijoles refritos,Isadora,430g,Frijoles refritos
+Enlatados,Elote,Del Monte,410g,Granos de elote
+Enlatados,Champiñones,Del Monte,184g,Champiñones rebanados
+Enlatados,Puré de tomate,Del Monte,210g,Puré de tomate
+Enlatados,Chiles en vinagre,La Costeña,220g,Chiles en vinagre
+Enlatados,Rajas de chile poblano,La Costeña,220g,Rajas de chile poblano
+Pastas,Espagueti,Barilla,500g,Pasta espagueti
+Pastas,Codito,La Moderna,200g,Pasta codito
+Pastas,Concha,La Moderna,200g,Pasta concha
+Pastas,Fideo,La Moderna,200g,Fideo
+Pastas,Lasaña,Barilla,500g,Pasta para lasaña
+Pastas,Sopa de letras,La Moderna,200g,Sopa de letras
+Pastas,Sopa de estrella,La Moderna,200g,Sopa de estrella
+Pastas,Macarrón,La Moderna,200g,Pasta macarrón
+Harinas,Harina de trigo,Tres Estrellas,1Kg,Harina de trigo
+Harinas,Harina de maíz,Maseca,1Kg,Harina de maíz nixtamalizado
+Harinas,Harina preparada,Tres Estrellas,1Kg,Harina para hot cakes
+Harinas,Fécula de maíz,Maizena,400g,Fécula de maíz
+Harinas,Harina integral,Tres Estrellas,1Kg,Harina de trigo integral
+Azúcares,Azúcar blanca,Zulka,1Kg,Azúcar refinada
+Azúcares,Azúcar morena,Zulka,1Kg,Azúcar morena
+Azúcares,Azúcar mascabado,Zulka,500g,Azúcar mascabado
+Azúcares,Miel de abeja,Carlota,1Kg,Miel de abeja natural
+Azúcares,Miel de maple,Aunt Jemima,355ml,Miel de maple
+Azúcares,Piloncillo,Tradicional,1Kg,Piloncillo
+Bebidas,Café soluble,Nescafé,225g,Café soluble
+Bebidas,Café molido,Legal,500g,Café molido
+Bebidas,Té negro,McCormick,25 sobres,Té negro
+Bebidas,Chocolate en polvo,Nesquik,400g,Chocolate en polvo
+Bebidas,Agua embotellada,Bonafont,1.5L,Agua purificada
+Bebidas,Refresco de cola,Coca-Cola,2L,Refresco de cola
+Bebidas,Jugo de naranja,Del Valle,1L,Jugo de naranja
+Bebidas,Agua de jamaica,Del Valle,1L,Agua de jamaica
+Bebidas,Horchata,Del Valle,1L,Agua de horchata
+Bebidas,Cerveza,Corona,355ml,Cerveza clara
+Botanas,Papas fritas,Sabritas,170g,Papas fritas
+Botanas,Chicharrón,Barcel,60g,Chicharrón de harina
+Botanas,Cacahuates,Mafer,200g,Cacahuates japoneses
+Botanas,Palomitas,Act II,240g,Palomitas para microondas
+Botanas,Tostitos,Tostitos,300g,Totopos de maíz
+Botanas,Doritos,Doritos,260g,Totopos sabor nacho
+Botanas,Cheetos,Cheetos,150g,Botana de queso
+Botanas,Ruffles,Ruffles,290g,Papas onduladas
+Botanas,Takis,Takis,113g,Totopos enrollados picantes
+Botanas,Churrumais,Churrumais,62g,Botana de maíz
+Dulces,Chocolate Carlos V,Carlos V,18g,Chocolate con leche
+Dulces,Chocolate Hershey's,Hershey's,43g,Chocolate con leche
+Dulces,Paleta Vero,Vero,Pieza,Paleta de chile
+Dulces,Mazapán,De la Rosa,28g,Mazapán de cacahuate
+Dulces,Pulparindo,De la Rosa,14g,Dulce de tamarindo
+Dulces,Duvalin,Duvalin,18g,Crema de avellana
+Dulces,Pelón Pelo Rico,Lorena,Pieza,Dulce de tamarindo
+Dulces,Rockaleta,Jovy,Pieza,Paleta de chile
+Dulces,Chicles Trident,Trident,Paquete,Chicles sin azúcar
+Dulces,Chicles Clorets,Clorets,Paquete,Chicles de menta
+Carnes Frías,Jamón,FUD,500g,Jamón de pavo
+Carnes Frías,Salchicha,FUD,500g,Salchicha de pavo
+Carnes Frías,Chorizo,San Rafael,500g,Chorizo mexicano
+Carnes Frías,Tocino,FUD,500g,Tocino ahumado
+Carnes Frías,Salami,FUD,500g,Salami
+Productos de Limpieza,Jabón para trastes,Salvo,750ml,Jabón líquido para trastes
+Productos de Limpieza,Cloro,Cloralex,1L,Blanqueador
+Productos de Limpieza,Detergente,Ariel,1Kg,Detergente en polvo
+Productos de Limpieza,Suavizante,Suavitel,1L,Suavizante de telas
+Productos de Limpieza,Limpiador multiusos,Pinol,1L,Limpiador multiusos
+Productos de Limpieza,Jabón de barra,Zote,200g,Jabón para lavar ropa
+Productos de Limpieza,Esponja,Scotch-Brite,Pieza,Esponja para trastes
+Productos de Limpieza,Papel higiénico,Regio,4 rollos,Papel higiénico
+Productos de Limpieza,Servilletas,Pétalo,100 piezas,Servilletas de papel
+Productos de Limpieza,Toallas de papel,Bounty,2 rollos,Toallas de papel
+Higiene Personal,Jabón de tocador,Palmolive,150g,Jabón en barra
+Higiene Personal,Shampoo,Sedal,340ml,Shampoo
+Higiene Personal,Acondicionador,Sedal,340ml,Acondicionador
+Higiene Personal,Pasta dental,Colgate,75ml,Pasta dental
+Higiene Personal,Cepillo dental,Colgate,Pieza,Cepillo dental
+Higiene Personal,Desodorante,Rexona,50g,Desodorante en barra
+Higiene Personal,Gel para cabello,Ego,250ml,Gel para cabello
+Higiene Personal,Rastrillos,Gillette,Paquete,Rastrillos desechables
+Higiene Personal,Crema corporal,Nivea,400ml,Crema hidratante
+Higiene Personal,Talco,Mexsana,400g,Talco para el cuerpo
+Verduras y Frutas,Jitomate,Local,Kg,Jitomate bola
+Verduras y Frutas,Cebolla,Local,Kg,Cebolla blanca
+Verduras y Frutas,Papa,Local,Kg,Papa blanca
+Verduras y Frutas,Zanahoria,Local,Kg,Zanahoria
+Verduras y Frutas,Aguacate,Local,Kg,Aguacate Hass
+Verduras y Frutas,Limón,Local,Kg,Limón verde
+Verduras y Frutas,Chile serrano,Local,Kg,Chile serrano
+Verduras y Frutas,Chile jalapeño,Local,Kg,Chile jalapeño
+Verduras y Frutas,Cilantro,Local,Manojo,Cilantro fresco
+Verduras y Frutas,Lechuga,Local,Pieza,Lechuga romana
+Verduras y Frutas,Plátano,Local,Kg,Plátano Tabasco
+Verduras y Frutas,Manzana,Local,Kg,Manzana roja
+Verduras y Frutas,Naranja,Local,Kg,Naranja valencia
+Verduras y Frutas,Sandía,Local,Kg,Sandía
+Verduras y Frutas,Melón,Local,Kg,Melón
+Verduras y Frutas,Piña,Local,Pieza,Piña
+Verduras y Frutas,Mango,Local,Kg,Mango manila
+Verduras y Frutas,Papaya,Local,Kg,Papaya maradol
+Verduras y Frutas,Chayote,Local,Kg,Chayote
+Verduras y Frutas,Calabaza,Local,Kg,Calabacita italiana
+Carnes,Carne molida,Local,Kg,Carne de res molida
+Carnes,Bistec,Local,Kg,Bistec de res
+Carnes,Arrachera,Local,Kg,Arrachera
+Carnes,Pechuga de pollo,Local,Kg,Pechuga de pollo sin hueso
+Carnes,Pierna de pollo,Local,Kg,Pierna y muslo de pollo
+Carnes,Pollo entero,Local,Kg,Pollo entero
+Carnes,Carne de cerdo,Local,Kg,Carne de cerdo
+Carnes,Costilla de cerdo,Local,Kg,Costilla de cerdo
+Carnes,Pescado,Local,Kg,Pescado fresco
+Carnes,Camarón,Local,Kg,Camarón
+Huevos,Huevo blanco,Bachoco,18 piezas,Huevo blanco
+Huevos,Huevo rojo,San Juan,18 piezas,Huevo rojo
+Especias Mexicanas,Chile guajillo,Tradicional,100g,Chile guajillo seco
+Especias Mexicanas,Chile ancho,Tradicional,100g,Chile ancho seco
+Especias Mexicanas,Chile pasilla,Tradicional,100g,Chile pasilla seco
+Especias Mexicanas,Chile de árbol,Tradicional,100g,Chile de árbol seco
+Especias Mexicanas,Chile morita,Tradicional,100g,Chile morita seco
+Especias Mexicanas,Achiote,Tradicional,100g,Pasta de achiote
+Especias Mexicanas,Epazote,Tradicional,20g,Epazote seco
+Especias Mexicanas,Hoja santa,Tradicional,Manojo,Hoja santa fresca
+Especias Mexicanas,Clavo,McCormick,30g,Clavo de olor
+Especias Mexicanas,Pimienta gorda,McCormick,40g,Pimienta gorda
+Productos Típicos,Mole,Doña María,235g,Mole poblano
+Productos Típicos,Adobo,La Costeña,220g,Adobo para carne
+Productos Típicos,Nopales,La Costeña,460g,Nopales en escabeche
+Productos Típicos,Tamarindo,Tradicional,500g,Tamarindo natural
+Productos Típicos,Cajeta,Coronado,300g,Cajeta de leche de cabra
+Productos Típicos,Ate,Tradicional,500g,Ate de membrillo
+Productos Típicos,Chocolate de mesa,Abuelita,540g,Chocolate de mesa
+Productos Típicos,Champurrado,Maizena,500g,Mezcla para champurrado
+Productos Típicos,Tequila,José Cuervo,750ml,Tequila reposado
+Productos Típicos,Mezcal,400 Conejos,750ml,Mezcal artesanal
